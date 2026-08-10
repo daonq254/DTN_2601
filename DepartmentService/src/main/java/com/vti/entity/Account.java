@@ -46,3 +46,4 @@ public class Account implements Serializable {
     @CreationTimestamp
     private Date createDate;
 }
+
